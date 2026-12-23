@@ -9,14 +9,14 @@ API_Key = os.environ.get("RIOT_KEY")
 Server = "na1"
 Queue = "RANKED_SOLO_5x5"
 
-Ranks = ["Bronze", "Silver", "Gold", "Platinum", "Emerald", "Diamond"]
+Ranks = ["Iron","Bronze", "Silver", "Gold", "Platinum", "Emerald", "Diamond"]
 Tiers = ["IV", "III", "II", "I"]
 
 
 
 Players_Per_Tier = 20
 
-Max_Pages = {"Bronze": 10, "Silver" : 10, "Gold" : 10, "Platinum" : 10, "Emerald" : 10, "Diamond": 10}
+Max_Pages = {"Iron": 10, "Bronze": 10, "Silver" : 10, "Gold" : 10, "Platinum" : 10, "Emerald" : 10, "Diamond": 10}
 
 Pause_seconds = 1.3
 
