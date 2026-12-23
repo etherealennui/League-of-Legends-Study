@@ -1,0 +1,7 @@
+player_key_PRIVATE.csv
+players_original_PRIVATE.csv
+raw_data/
+.env
+__pycache__/
+desktop.ini
+league_backup.py
